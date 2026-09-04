@@ -1,0 +1,11 @@
+
+body {
+  min-width: 320px;
+  background: #f7f9f6;
+  font-family: 'Trebuchet MS', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}

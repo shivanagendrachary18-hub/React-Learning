@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #102a43;
+  font: 800 15px/1 Georgia, serif;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+
+.brand span {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  background: #ef6f61;
+  color: white;
+  font: 800 11px/1 ui-monospace, monospace;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16a394;
+  box-shadow: 0 0 0 4px #d8f3ee;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+  gap: 8vw;
+  align-items: center;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  color: #102a43;
+}
+
+h1 {
+  max-width: 680px;
+  font-size: clamp(3.5rem, 8vw, 7.4rem);
+  line-height: .9;
+  letter-spacing: -.055em;
+}
+
+h1 em {
+  color: #ef6f61;
+  font-style: italic;
+}
+
+h2 {
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+
+.hero-copy {
+  max-width: 540px;
+  margin-top: 26px;
+  color: #486581;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.eyebrow {
+  font: 800 11px/1 ui-monospace, monospace;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.primary-button {
+  display: inline-flex;
+  gap: 18px;
+  align-items: center;
+  border: 0;
+  background: #102a43;
+  color: #fff;
+  padding: 15px 18px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.primary-button:hover {
+  background: #ef6f61;
+  transform: translateY(-2px);
+}
+
+.code-note {
+  position: relative;
+  padding: 25px 25px 22px;
+  background: #102a43;
+  color: white;
+  box-shadow: 14px 14px 0 #f4c95d;
+  transform: rotate(2deg);
+}
+
+.code-top {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 25px;
+}
+
+.code-top span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef6f61;
+}
+
+.code-top span:nth-child(2) {
+  background: #f4c95d;
+}
+
+.code-top span:nth-child(3) {
+  background: #5fc3b5;
+}
+
+.code-note pre {
+  margin: 0;
+  font: 700 14px/1.8 ui-monospace, monospace;
+}
+
+.code-note p {
+  margin-top: 25px;
+  color: #9fb3c8;
+  font-size: 12px;
+}
+
+.code-muted {
+  color: #9fb3c8;
+}
+
+.code-tag {
+  color: #5fc3b5;
+}
+
+.code-prop {
+  color: #f4c95d;
+}
+
+.code-string {
+  color: #ef9a91;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 630px;
+  border-top: 1px solid #bcccdc;
+  border-bottom: 1px solid #bcccdc;
+}
+
+.stats-row div {
+  padding: 16px 18px 17px;
+  border-right: 1px solid #bcccdc;
+}
+
+.stats-row div:last-child {
+  border-right: 0;
+}
+
+.stats-row strong,
+.stats-row span {
+  display: block;
+}
+
+.stats-row strong {
+  color: #102a43;
+  font: 700 28px/1 Georgia, serif;
+}
+
+.stats-row span {
+  margin-top: 4px;
+  color: #627d98;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter {
+  border: 1px solid #d9e2ec;
+  background: transparent;
+  color: #627d98;
+  padding: 8px 11px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  border-color: #102a43;
+  background: #102a43;
+  color: white;
+}
+
+.lesson-card {
+  position: relative;
+  min-height: 205px;
+  padding: 22px;
+  border: 1px solid #d9e2ec;
+  background: rgba(255, 255, 255, .7);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.lesson-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 8px 8px 0 #d8f3ee;
+}
+
+.lesson-mark {
+  width: 34px;
+  height: 5px;
+  margin-bottom: 24px;
+}
+
+.lesson-mark.coral {
+  background: #ef6f61;
+}
+
+.lesson-mark.teal {
+  background: #16a394;
+}
+
+.lesson-mark.gold {
+  background: #f4c95d;
+}
+
+.lesson-card h3 {
+  margin-top: 22px;
+  font-size: 25px;
+  line-height: 1.05;
+}
+
+.lesson-card p {
+  margin-top: 10px;
+  color: #627d98;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .code-note {
+    max-width: 350px;
+  }
+
+  .stats-row {
+    max-width: none;
+  }
+
+  .stats-row div {
+    padding-inline: 10px;
+  }
+
+  .stats-row span {
+    font-size: 9px;
+  }
+}
